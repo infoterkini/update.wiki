@@ -1,4 +1,4 @@
-I need to lose weight fast too many beings invite this same interrogate, but in several different ways.
+**I need to lose weight fast** too many beings invite this same interrogate, but in several different ways.
 
 Either they need it for swimming trunks season, a party, dance, meeting, vacation, etc.
 
@@ -22,7 +22,7 @@ What you will need to do is figure out what kind of menus you enjoy, that are al
 
 Spawn your menus consist of Proteins( Chicken, Fish, Meat, Nuts, etc .) Vegetables, and Carbohydrates (Brown Rice, Sweet Potatoes, Whole Wheat Bread, etc.
 
-You can also establish some awful banquets that are still healthy for you that you would not think fit on a diet schedule, but you have to make sure you follow these i need to lose weight fast programs.
+You can also establish some awful banquets that are still healthy for you that you would not think fit on a diet schedule, but you have to make sure you follow these [i need to lose weight fast](http://weightlossprogramsblog.com/i-need-to-lose-weight-fast/) programs.
 
 Eat in Moderation: You is devour a lot of the menus you enjoy, but make sure to bide well below what your organization can use against you...meaning that you want to shine more calories than accumulate the calories.
 
